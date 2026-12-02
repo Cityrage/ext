@@ -1,0 +1,10 @@
+{
+  "expires_at": 1797409559,
+  "kid": "release-v1",
+  "published_at": 1796199959,
+  "sha256": "c6df6fb6fdce82119328c55a872050263d4ae0b0ce685d2faea75fcd882064d3",
+  "signature": "csprnubpMc-Y6ywtJhu_HTUY5VKNCFf_3cqpkHDf8t_STSkcQl8CXeaTFYfpUHANvCMbaT6RnNlTF2mFYjkS6A",
+  "size": 7134720,
+  "url": "https://getmercury.xyz/releases/Mercury-1.10.3.exe",
+  "version": "1.10.3"
+}
