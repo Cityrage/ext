@@ -1,0 +1,10 @@
+{
+  "expires_at": 1798042376,
+  "kid": "release-v1",
+  "published_at": 1796832776,
+  "sha256": "719438fb15eaf4fd3fc11dcf4d3aa7bc49cfdd8b89e0925aa3b7230f1d6a836f",
+  "signature": "IDIh0Wc-sYaeYvkY1Z-Ca0GZryygnoIhs1G_NLbDYZzmgMOKAS-xcU8olKI7VssFBxdMFyLKIcsjvlXNgysqIw",
+  "size": 8010240,
+  "url": "https://getmercury.xyz/releases/Mercury-1.10.4.exe",
+  "version": "1.10.4"
+}
