@@ -1,0 +1,10 @@
+{
+  "expires_at": 1798196839,
+  "kid": "release-v1",
+  "published_at": 1796987239,
+  "sha256": "9f3b2b21fd09ea2ecc7098c2b8f97ea8122c3739b289db92086f3acd8b1d8508",
+  "signature": "SRj63D5Qg6XCMzhTLv7DnL1CaFn5MCmx-tNrPqfZUMLI_DcXWObsVQbhSrCQndfbnqO_OpI6VR745r_Zic29Kg",
+  "size": 8021504,
+  "url": "https://getmercury.xyz/releases/Mercury-1.10.5.exe",
+  "version": "1.10.5"
+}
